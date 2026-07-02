@@ -4,13 +4,27 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "nodemon index.js",
+    "start": "nodemon server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3",
+    "nodemon": "^3.1.14",
+    "openai": "^6.45.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r6089220-dev/day17-project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/r6089220-dev/day17-project/issues"
+  },
+  "homepage": "https://github.com/r6089220-dev/day17-project#readme"
 }
